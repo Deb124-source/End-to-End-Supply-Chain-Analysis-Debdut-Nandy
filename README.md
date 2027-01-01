@@ -6,6 +6,10 @@ The project transforms structured supply chain data into an integrated analytica
 
 ---
 
+## A Dashboard image (1 of 5)
+
+<img src="dashboards/WhatsApp Image 2026-12-31 at 11.46.35 AM (4).jpeg" width="200">
+
 ## Project Overview
 
 Supply chain operations involve multiple interconnected business processes, from procurement and inventory management to shipment tracking and transportation.
