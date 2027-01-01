@@ -1,0 +1,61 @@
+ProductID,ProductName,Category,SupplierID,UnitCost,UnitPrice,ReorderPoint,LeadTimeDays
+PRD001,Electronics Product 01,Electronics,SUP001,203.04,311.72,66,19
+PRD002,Home Product 02,Home & Kitchen,SUP002,183.74,240.92,75,21
+PRD003,Office Product 03,Office Supplies,SUP003,199.81,351.85,73,5
+PRD004,Industrial Product 04,Industrial,SUP004,121.5,181.16,42,20
+PRD005,Apparel Product 05,Apparel,SUP005,170.25,303.86,76,11
+PRD006,Electronics Product 06,Electronics,SUP006,65.26,105.1,109,4
+PRD007,Home Product 07,Home & Kitchen,SUP007,216.56,359.62,40,17
+PRD008,Office Product 08,Office Supplies,SUP008,97.34,183.09,67,19
+PRD009,Industrial Product 09,Industrial,SUP009,204.15,281.02,59,11
+PRD010,Apparel Product 10,Apparel,SUP010,19.04,25.71,95,15
+PRD011,Electronics Product 11,Electronics,SUP011,195.68,367.66,64,9
+PRD012,Home Product 12,Home & Kitchen,SUP012,101.36,157.64,100,6
+PRD013,Office Product 13,Office Supplies,SUP013,40.74,63.52,56,7
+PRD014,Industrial Product 14,Industrial,SUP014,176.79,271.22,40,18
+PRD015,Apparel Product 15,Apparel,SUP015,184.47,268.04,97,18
+PRD016,Electronics Product 16,Electronics,SUP001,210.8,316.59,110,8
+PRD017,Home Product 17,Home & Kitchen,SUP002,179.99,241.34,104,6
+PRD018,Office Product 18,Office Supplies,SUP003,9.86,17.37,99,15
+PRD019,Industrial Product 19,Industrial,SUP004,185.7,326.36,77,11
+PRD020,Apparel Product 20,Apparel,SUP005,151.32,202.9,48,5
+PRD021,Electronics Product 21,Electronics,SUP006,176.44,274.58,106,13
+PRD022,Home Product 22,Home & Kitchen,SUP007,200.78,333.81,78,13
+PRD023,Office Product 23,Office Supplies,SUP008,148.92,215.57,82,3
+PRD024,Industrial Product 24,Industrial,SUP009,118.05,164.03,51,10
+PRD025,Apparel Product 25,Apparel,SUP010,223.06,312.74,103,4
+PRD026,Electronics Product 26,Electronics,SUP011,78.91,113.7,66,15
+PRD027,Home Product 27,Home & Kitchen,SUP012,148.37,261.06,119,15
+PRD028,Office Product 28,Office Supplies,SUP013,110.41,196.43,55,6
+PRD029,Industrial Product 29,Industrial,SUP014,13.72,17.95,98,16
+PRD030,Apparel Product 30,Apparel,SUP015,124.39,168.53,110,12
+PRD031,Electronics Product 31,Electronics,SUP001,46.38,78.97,72,11
+PRD032,Home Product 32,Home & Kitchen,SUP002,104.02,150.41,89,14
+PRD033,Office Product 33,Office Supplies,SUP003,99.18,129.63,57,5
+PRD034,Industrial Product 34,Industrial,SUP004,250.4,460.88,72,16
+PRD035,Apparel Product 35,Apparel,SUP005,75.0,141.0,50,17
+PRD036,Electronics Product 36,Electronics,SUP006,188.66,290.93,95,8
+PRD037,Home Product 37,Home & Kitchen,SUP007,32.29,59.31,37,11
+PRD038,Office Product 38,Office Supplies,SUP008,59.0,85.48,101,14
+PRD039,Industrial Product 39,Industrial,SUP009,52.55,94.95,26,17
+PRD040,Apparel Product 40,Apparel,SUP010,189.3,289.79,54,14
+PRD041,Electronics Product 41,Electronics,SUP011,155.19,259.54,84,4
+PRD042,Home Product 42,Home & Kitchen,SUP012,112.78,144.03,42,12
+PRD043,Office Product 43,Office Supplies,SUP013,91.13,122.47,89,4
+PRD044,Industrial Product 44,Industrial,SUP014,156.09,212.42,53,20
+PRD045,Apparel Product 45,Apparel,SUP015,154.43,227.86,83,14
+PRD046,Electronics Product 46,Electronics,SUP001,13.75,25.75,64,12
+PRD047,Home Product 47,Home & Kitchen,SUP002,205.25,267.6,51,12
+PRD048,Office Product 48,Office Supplies,SUP003,131.66,244.83,40,13
+PRD049,Industrial Product 49,Industrial,SUP004,127.32,181.24,115,9
+PRD050,Apparel Product 50,Apparel,SUP005,139.21,213.73,52,3
+PRD051,Electronics Product 51,Electronics,SUP006,216.23,396.24,76,5
+PRD052,Home Product 52,Home & Kitchen,SUP007,147.62,194.94,88,15
+PRD053,Office Product 53,Office Supplies,SUP008,78.87,132.39,94,16
+PRD054,Industrial Product 54,Industrial,SUP009,201.7,266.25,83,20
+PRD055,Apparel Product 55,Apparel,SUP010,66.01,84.12,38,13
+PRD056,Electronics Product 56,Electronics,SUP011,101.47,181.57,68,18
+PRD057,Home Product 57,Home & Kitchen,SUP012,87.92,164.36,85,8
+PRD058,Office Product 58,Office Supplies,SUP013,137.79,195.16,119,20
+PRD059,Industrial Product 59,Industrial,SUP014,49.48,63.29,53,11
+PRD060,Apparel Product 60,Apparel,SUP015,258.08,472.18,33,17

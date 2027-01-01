@@ -1,0 +1,6 @@
+WarehouseID,WarehouseName,City,Region,CapacityUnits
+WH001,Kolkata Central,Kolkata,East,18000
+WH002,Delhi North,Delhi,North,22000
+WH003,Mumbai West,Mumbai,West,25000
+WH004,Chennai South,Chennai,South,20000
+WH005,Bengaluru Hub,Bengaluru,South,21000

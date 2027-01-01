@@ -1,0 +1,16 @@
+SupplierID,SupplierName,SupplierRegion,Country,SupplierRating,ContractStatus
+SUP001,Supplier 01,South,China,4.8,Active
+SUP002,Supplier 02,East,Vietnam,4.8,Active
+SUP003,Supplier 03,West,Germany,3.9,Under Review
+SUP004,Supplier 04,Central,Bangladesh,3.5,Active
+SUP005,Supplier 05,North,India,4.5,Active
+SUP006,Supplier 06,South,China,4.3,Active
+SUP007,Supplier 07,East,Vietnam,3.6,Under Review
+SUP008,Supplier 08,West,Germany,3.0,Active
+SUP009,Supplier 09,Central,Bangladesh,4.4,Active
+SUP010,Supplier 10,North,India,3.4,Active
+SUP011,Supplier 11,South,China,4.9,Under Review
+SUP012,Supplier 12,East,Vietnam,3.3,Active
+SUP013,Supplier 13,West,Germany,3.1,Active
+SUP014,Supplier 14,Central,Bangladesh,4.6,Active
+SUP015,Supplier 15,North,India,3.1,Under Review
