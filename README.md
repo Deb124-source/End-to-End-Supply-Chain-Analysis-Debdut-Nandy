@@ -8,7 +8,7 @@ The project transforms structured supply chain data into an integrated analytica
 
 ## A Dashboard image (1 of 5)
 
-<img src="dashboards/WhatsApp Image 2026-12-31 at 11.46.35 AM (4).jpeg" width="200">
+<img src="dashboards/WhatsApp Image 2026-12-31 at 11.46.35 AM (4).jpeg" width="600">
 
 ## Project Overview
 
